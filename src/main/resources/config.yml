@@ -1,0 +1,36 @@
+# ChatFilter Configuration
+
+# List of blocked words (case insensitive)
+blocked-words:
+  - badword1
+  - badword2
+  - badword3
+
+# What to replace blocked words with
+replacement: "***"
+
+# Action when a player uses a blocked word
+# Options: warn, mute, kick, none
+action: warn
+
+# Warning message sent to the player
+warning-message: "&cWatch your language! That word is not allowed here."
+
+# Number of warnings before muting
+warnings-before-mute: 3
+
+# Mute duration in seconds (0 = permanent until server restart)
+mute-duration: 60
+
+# Message shown when a muted player tries to chat
+mute-message: "&cYou are muted for &e%time% &cseconds."
+
+# Notify admins when a word is blocked
+notify-admins: true
+admin-notification: "&8[&cFilter&8] &e%player% &7tried to say: &c%word%"
+
+# Also check signs
+check-signs: true
+
+# Log blocked messages to console
+log-to-console: true
